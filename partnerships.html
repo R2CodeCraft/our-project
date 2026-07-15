@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Partner with AGHA to drive digital transformation. Explore partnership opportunities, sponsorship packages, and corporate collaboration programs.">
+    <meta name="keywords"
+        content="AGHA partnerships, sponsorships, corporate collaboration, educational partnerships, innovation partnerships">
+    <title>Partnerships & Sponsorships | AGHA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+
+        // Smooth scrolling for anchor links
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">AGHA</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="index.html" class="navbar__logo" aria-label="AGHA Home">AGHA</a>
+
+            <ul class="navbar__menu">
+                <li><a href="index.html" class="navbar__link">Home</a></li>
+                <li><a href="about.html" class="navbar__link">About</a></li>
+                <li><a href="products.html" class="navbar__link">Products</a></li>
+                <li><a href="services.html" class="navbar__link">Services</a></li>
+                <li><a href="impact.html" class="navbar__link">Impact</a></li>
+                <li><a href="partnerships.html" class="navbar__link navbar__link--active">Partnerships</a></li>
+                <li><a href="careers.html" class="navbar__link">Careers</a></li>
+                <li><a href="newsroom.html" class="navbar__link">Newsroom</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                            </svg>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button id="langToggle" class="navbar__link"
+                        style="background: none; border: none; cursor: pointer; font-weight: 500;">
+                        <span id="langText">FR</span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section section--hero bg-gradient-primary">
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="reveal">
+                    <p class="section__subtitle">Partnerships & Sponsorships</p>
+                    <h1 class="section__title">Collaborate to <span class="text-gradient">Transform Communities</span>
+                    </h1>
+                    <p class="section__description mb-6">Join forces with AGHA to drive digital innovation and create
+                        lasting impact. Together, we can build solutions that matter.</p>
+                    <div class="flex flex--wrap gap-4">
+                        <a href="#partnership-form" class="btn btn--primary btn--large btn-animated ripple">
+                            Become a Partner
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a href="#volunteer" class="btn btn--secondary btn--large">
+                            Volunteer With Us
+                        </a>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <div class="floating">
+                        <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="250" cy="200" r="150" fill="url(#grad1)" opacity="0.1" />
+                            <circle cx="250" cy="200" r="100" fill="url(#grad2)" opacity="0.15" />
+                            <circle cx="250" cy="200" r="50" fill="url(#grad1)" opacity="0.2" />
+                            <path d="M250 50 L250 350 M100 200 L400 200" stroke="url(#grad1)" stroke-width="2"
+                                opacity="0.3" />
+                            <circle cx="250" cy="200" r="20" fill="url(#grad2)" />
+                            <circle cx="320" cy="150" r="10" fill="url(#grad1)" />
+                            <circle cx="180" cy="250" r="10" fill="url(#grad1)" />
+                            <circle cx="300" cy="280" r="8" fill="url(#grad2)" />
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#2F80FF" />
+                                    <stop offset="100%" style="stop-color:#00C853" />
+                                </linearGradient>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00C853" />
+                                    <stop offset="100%" style="stop-color:#2F80FF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnership Types -->
+    <section class="section" id="types">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Partnership Opportunities</p>
+                <h2 class="section__title">Ways to <span class="text-gradient">Collaborate</span></h2>
+                <p class="section__description">Explore various partnership models tailored to your organization's goals
+                    and capacity.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v9" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Corporate Partnerships</h3>
+                    <p class="card__description">Strategic alliances with businesses to co-develop solutions, share
+                        resources, and expand market reach. Perfect for companies seeking innovation partnerships.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Joint product development
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Technology integration
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Market expansion
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Educational Collaborations</h3>
+                    <p class="card__description">Partner with schools, universities, and training institutions to
+                        enhance digital literacy and provide practical learning opportunities.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Internship programs
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Curriculum development
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Research partnerships
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Innovation Partnerships</h3>
+                    <p class="card__description">Collaborate on cutting-edge projects in AI, blockchain, IoT, and
+                        emerging technologies. Perfect for startups and tech companies.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            R&D collaboration
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Prototype development
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Technology transfer
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Government Partnerships</h3>
+                    <p class="card__description">Work with government agencies to implement digital solutions for public
+                        services, civic engagement, and community development.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Public service digitization
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Smart city initiatives
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Civic tech solutions
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">NGO & Non-Profit</h3>
+                    <p class="card__description">Partner with non-profit organizations to leverage technology for social
+                        impact, community development, and humanitarian causes.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Impact measurement tools
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Community platforms
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Resource optimization
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23" />
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Sponsorship Programs</h3>
+                    <p class="card__description">Sponsor AGHA events, programs, and initiatives while gaining brand
+                        visibility and supporting digital transformation in communities.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Event sponsorship
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Program funding
+                        </li>
+                        <li
+                            style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Brand recognition
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsorship Packages -->
+    <section class="section bg-soft-gray" id="packages">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Sponsorship Packages</p>
+                <h2 class="section__title">Choose Your <span class="text-gradient">Impact Level</span></h2>
+                <p class="section__description">Select a sponsorship package that aligns with your organization's goals
+                    and budget.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div style="text-align: center; padding: var(--space-4);">
+                        <h3 style="margin-bottom: var(--space-1);">Community Partner</h3>
+                        <div
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--color-primary-blue); margin-bottom: var(--space-2);">
+                            $1,000<span style="font-size: 1rem; font-weight: 400; color: #666;">/year</span></div>
+                        <p style="color: #666; margin-bottom: var(--space-4);">Perfect for small businesses and local
+                            organizations</p>
+                        <ul style="list-style: none; padding: 0; text-align: left; margin-bottom: var(--space-4);">
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Logo on website partners page
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Social media shoutout
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Newsletter mention
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Event attendance
+                            </li>
+                        </ul>
+                        <a href="#partnership-form" class="btn btn--primary" style="width: 100%;">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal"
+                    style="border: 2px solid var(--color-primary-blue); position: relative;">
+                    <div
+                        style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--color-primary-blue); color: white; padding: var(--space-1) var(--space-3); border-radius: var(--radius-full); font-size: 0.875rem; font-weight: 600;">
+                        Most Popular</div>
+                    <div style="text-align: center; padding: var(--space-4);">
+                        <h3 style="margin-bottom: var(--space-1);">Strategic Partner</h3>
+                        <div
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--color-primary-blue); margin-bottom: var(--space-2);">
+                            $5,000<span style="font-size: 1rem; font-weight: 400; color: #666;">/year</span></div>
+                        <p style="color: #666; margin-bottom: var(--space-4);">Ideal for growing companies seeking
+                            visibility</p>
+                        <ul style="list-style: none; padding: 0; text-align: left; margin-bottom: var(--space-4);">
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Everything in Community Partner
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Featured partner spotlight
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Co-branded content
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Event sponsorship
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Priority support access
+                            </li>
+                        </ul>
+                        <a href="#partnership-form" class="btn btn--primary" style="width: 100%;">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="text-align: center; padding: var(--space-4);">
+                        <h3 style="margin-bottom: var(--space-1);">Impact Partner</h3>
+                        <div
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--color-primary-blue); margin-bottom: var(--space-2);">
+                            Custom<span style="font-size: 1rem; font-weight: 400; color: #666;">/year</span></div>
+                        <p style="color: #666; margin-bottom: var(--space-4);">For organizations seeking deep
+                            collaboration</p>
+                        <ul style="list-style: none; padding: 0; text-align: left; margin-bottom: var(--space-4);">
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Everything in Strategic Partner
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Custom partnership program
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Joint product development
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Exclusive collaboration rights
+                            </li>
+                            <li
+                                style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Board advisory seat
+                            </li>
+                        </ul>
+                        <a href="#partnership-form" class="btn btn--primary" style="width: 100%;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnership Application Form -->
+    <section class="section" id="partnership-form">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Get Started</p>
+                <h2 class="section__title">Partnership <span class="text-gradient">Application</span></h2>
+                <p class="section__description">Fill out the form below and our partnership team will reach out to
+                    discuss collaboration opportunities.</p>
+            </div>
+
+            <div class="grid grid--2 gap-8">
+                <div class="reveal">
+                    <form class="form" id="partnershipForm">
+                        <div class="form__group">
+                            <label for="organization" class="form__label">Organization Name *</label>
+                            <input type="text" id="organization" name="organization" class="form__input" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="contact" class="form__label">Contact Person *</label>
+                            <input type="text" id="contact" name="contact" class="form__input" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form__input" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form__input">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="partnership-type" class="form__label">Partnership Type *</label>
+                            <select id="partnership-type" name="partnership-type" class="form__input" required>
+                                <option value="">Select partnership type</option>
+                                <option value="corporate">Corporate Partnership</option>
+                                <option value="educational">Educational Collaboration</option>
+                                <option value="innovation">Innovation Partnership</option>
+                                <option value="government">Government Partnership</option>
+                                <option value="ngo">NGO/Non-Profit</option>
+                                <option value="sponsorship">Sponsorship</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="package" class="form__label">Interested Package</label>
+                            <select id="package" name="package" class="form__input">
+                                <option value="">Select package</option>
+                                <option value="community">Community Partner ($1,000/year)</option>
+                                <option value="strategic">Strategic Partner ($5,000/year)</option>
+                                <option value="impact">Impact Partner (Custom)</option>
+                            </select>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="message" class="form__label">Tell Us About Your Organization *</label>
+                            <textarea id="message" name="message" class="form__input" rows="5" required
+                                placeholder="Describe your organization, goals, and how you'd like to collaborate with AGHA..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--large btn-animated ripple">
+                            Submit Application
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="reveal">
+                    <div class="card" style="background: var(--gradient-primary); color: white;">
+                        <div style="padding: var(--space-6);">
+                            <h3 style="color: white; margin-bottom: var(--space-3);">Why Partner With AGHA?</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Real Community Impact</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Your partnership directly contributes to transforming communities through
+                                            technology.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Brand Visibility</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Gain exposure through our events, digital platforms, and community
+                                            initiatives.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Innovation Access</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Collaborate on cutting-edge projects in AI, blockchain, and emerging
+                                            technologies.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Networking Opportunities</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Connect with like-minded organizations, government agencies, and industry
+                                            leaders.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Talent Pipeline</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Access skilled talent through our training programs and internship
+                                            initiatives.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-top: var(--space-4);">
+                        <div style="padding: var(--space-4);">
+                            <h4 style="margin-bottom: var(--space-2);">Contact Partnership Team</h4>
+                            <p style="color: #666; margin-bottom: var(--space-3);">Have questions? Reach out directly to
+                                our partnerships team.</p>
+                            <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+                                <a href="mailto:partnerships@agha.com" class="btn btn--secondary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" style="margin-right: var(--space-1);">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                    partnerships@agha.com
+                                </a>
+                                <a href="tel:+1234567890" class="btn btn--secondary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" style="margin-right: var(--space-1);">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg>
+                                    651588585
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnership Process -->
+    <section class="section bg-soft-gray" id="process">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">How It Works</p>
+                <h2 class="section__title">Partnership <span class="text-gradient">Process</span></h2>
+                <p class="section__description">Our streamlined process ensures a smooth journey from initial contact to
+                    successful collaboration.</p>
+            </div>
+
+            <div class="grid grid--4 gap-6">
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-3); color: white; font-size: 1.5rem; font-weight: 800;">
+                        1</div>
+                    <h3 class="card__title">Submit Application</h3>
+                    <p class="card__description">Fill out our partnership form with your organization details and
+                        collaboration interests.</p>
+                </div>
+
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-3); color: white; font-size: 1.5rem; font-weight: 800;">
+                        2</div>
+                    <h3 class="card__title">Initial Review</h3>
+                    <p class="card__description">Our team reviews your application and assesses alignment with our
+                        mission and goals.</p>
+                </div>
+
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-3); color: white; font-size: 1.5rem; font-weight: 800;">
+                        3</div>
+                    <h3 class="card__title">Discovery Call</h3>
+                    <p class="card__description">We schedule a meeting to discuss opportunities, expectations, and
+                        collaboration models.</p>
+                </div>
+
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div
+                        style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-3); color: white; font-size: 1.5rem; font-weight: 800;">
+                        4</div>
+                    <h3 class="card__title">Partnership Agreement</h3>
+                    <p class="card__description">We formalize the partnership and begin our collaborative journey
+                        together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer with AGHA Section -->
+    <section class="section" id="volunteer">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Volunteer Program</p>
+                <h2 class="section__title">Volunteer with <span class="text-gradient">AGHA</span></h2>
+                <p class="section__description">Join our community of volunteers dedicated to driving digital
+                    transformation and improving lives through technology.</p>
+            </div>
+
+            <!-- Why Volunteer -->
+            <div class="grid grid--3 gap-6 mb-8">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Community Impact</h3>
+                    <p class="card__description">Directly contribute to transforming communities through digital
+                        solutions that improve lives and create opportunities.</p>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Skill Development</h3>
+                    <p class="card__description">Enhance your technical and professional skills while working on real
+                        projects with experienced mentors and industry experts.</p>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Networking</h3>
+                    <p class="card__description">Connect with like-minded individuals, professionals, and organizations
+                        passionate about technology and social impact.</p>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 20h9" />
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Real Experience</h3>
+                    <p class="card__description">Gain hands-on experience working on impactful projects that can enhance
+                        your portfolio and career prospects.</p>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Recognition</h3>
+                    <p class="card__description">Receive certificates of appreciation, letters of recommendation, and
+                        recognition for your valuable contributions.</p>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Flexible Schedule</h3>
+                    <p class="card__description">Volunteer on your own terms with flexible time commitments that fit
+                        around your studies, work, or personal commitments.</p>
+                </div>
+            </div>
+
+            <!-- Volunteer Opportunities -->
+            <div class="section__header reveal" style="margin-top: var(--space-8);">
+                <p class="section__subtitle">Available Roles</p>
+                <h2 class="section__title">Volunteer <span class="text-gradient">Opportunities</span></h2>
+                <p class="section__description">Explore various volunteer positions that match your skills, interests,
+                    and availability.</p>
+            </div>
+
+            <div class="grid grid--2 gap-6">
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4);">
+                        <div class="card__icon" style="flex-shrink: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="card__title">Software Development Volunteer</h3>
+                            <p class="card__description">Contribute to open-source projects, help build features for our
+                                products, and assist with code reviews.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <p style="font-weight: 600; margin-bottom: var(--space-2);">Areas of Expertise Required:
+                                </p>
+                                <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #666;">
+                                    <li style="margin-bottom: var(--space-1);">• JavaScript, Python, or other
+                                        programming languages</li>
+                                    <li style="margin-bottom: var(--space-1);">• Web development (HTML, CSS, React,
+                                        etc.)</li>
+                                    <li style="margin-bottom: var(--space-1);">• Mobile app development (React Native,
+                                        Flutter)</li>
+                                    <li style="margin-bottom: var(--space-1);">• Backend development (Node.js, Django)
+                                    </li>
+                                </ul>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--color-primary-blue); color: white; border-radius: var(--radius-sm); font-size: 0.75rem;">Remote</span>
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: #666; color: white; border-radius: var(--radius-sm); font-size: 0.75rem; margin-left: var(--space-2);">5-10
+                                    hours/week</span>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#volunteer-form" class="btn btn--primary">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4);">
+                        <div class="card__icon" style="flex-shrink: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                                <path d="M2 2l7.586 7.586" />
+                                <circle cx="11" cy="11" r="2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="card__title">UI/UX Design Volunteer</h3>
+                            <p class="card__description">Help design user interfaces, create wireframes, conduct user
+                                research, and improve user experience across our products.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <p style="font-weight: 600; margin-bottom: var(--space-2);">Areas of Expertise Required:
+                                </p>
+                                <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #666;">
+                                    <li style="margin-bottom: var(--space-1);">• Figma, Adobe XD, or Sketch</li>
+                                    <li style="margin-bottom: var(--space-1);">• User research and testing</li>
+                                    <li style="margin-bottom: var(--space-1);">• Wireframing and prototyping</li>
+                                    <li style="margin-bottom: var(--space-1);">• Visual design principles</li>
+                                </ul>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--color-primary-blue); color: white; border-radius: var(--radius-sm); font-size: 0.75rem;">Remote</span>
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: #666; color: white; border-radius: var(--radius-sm); font-size: 0.75rem; margin-left: var(--space-2);">5-8
+                                    hours/week</span>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#volunteer-form" class="btn btn--primary">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4);">
+                        <div class="card__icon" style="flex-shrink: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="card__title">Community Outreach Volunteer</h3>
+                            <p class="card__description">Engage with communities, organize events, conduct workshops,
+                                and help spread awareness about our initiatives.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <p style="font-weight: 600; margin-bottom: var(--space-2);">Areas of Expertise Required:
+                                </p>
+                                <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #666;">
+                                    <li style="margin-bottom: var(--space-1);">• Strong communication skills</li>
+                                    <li style="margin-bottom: var(--space-1);">• Event planning and coordination</li>
+                                    <li style="margin-bottom: var(--space-1);">• Public speaking and presentation</li>
+                                    <li style="margin-bottom: var(--space-1);">• Social media management</li>
+                                </ul>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--color-primary-green); color: white; border-radius: var(--radius-sm); font-size: 0.75rem;">Hybrid</span>
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: #666; color: white; border-radius: var(--radius-sm); font-size: 0.75rem; margin-left: var(--space-2);">3-6
+                                    hours/week</span>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#volunteer-form" class="btn btn--primary">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4);">
+                        <div class="card__icon" style="flex-shrink: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M4 19.16A1 1 0 0 1 3 18V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4z" />
+                                <polyline points="4 6 12 12 20 6" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="card__title">Content & Marketing Volunteer</h3>
+                            <p class="card__description">Create content for blogs, social media, newsletters, and help
+                                with marketing campaigns and brand awareness.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <p style="font-weight: 600; margin-bottom: var(--space-2);">Areas of Expertise Required:
+                                </p>
+                                <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #666;">
+                                    <li style="margin-bottom: var(--space-1);">• Content writing and copywriting</li>
+                                    <li style="margin-bottom: var(--space-1);">• Social media management</li>
+                                    <li style="margin-bottom: var(--space-1);">• Graphic design basics</li>
+                                    <li style="margin-bottom: var(--space-1);">• SEO and digital marketing</li>
+                                </ul>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--color-primary-blue); color: white; border-radius: var(--radius-sm); font-size: 0.75rem;">Remote</span>
+                                <span
+                                    style="display: inline-block; padding: var(--space-1) var(--space-2); background: #666; color: white; border-radius: var(--radius-sm); font-size: 0.75rem; margin-left: var(--space-2);">4-8
+                                    hours/week</span>
+                            </div>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#volunteer-form" class="btn btn--primary">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Application Form -->
+    <section class="section bg-soft-gray" id="volunteer-form">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Join Our Team</p>
+                <h2 class="section__title">Volunteer <span class="text-gradient">Application</span></h2>
+                <p class="section__description">Fill out the form below to apply for a volunteer position. We'll review
+                    your application and get back to you soon.</p>
+            </div>
+
+            <div class="grid grid--2 gap-8">
+                <div class="reveal">
+                    <form class="form" id="volunteerForm">
+                        <div class="form__group">
+                            <label for="volunteer-fullname" class="form__label">Full Name *</label>
+                            <input type="text" id="volunteer-fullname" name="fullname" class="form__input" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-email" class="form__label">Email Address *</label>
+                            <input type="email" id="volunteer-email" name="email" class="form__input" required>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-phone" class="form__label">Phone Number</label>
+                            <input type="tel" id="volunteer-phone" name="phone" class="form__input">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-location" class="form__label">Location (City, Country)</label>
+                            <input type="text" id="volunteer-location" name="location" class="form__input">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-role" class="form__label">Volunteer Role *</label>
+                            <select id="volunteer-role" name="role" class="form__input" required>
+                                <option value="">Select volunteer role</option>
+                                <option value="software-development">Software Development Volunteer</option>
+                                <option value="ui-ux-design">UI/UX Design Volunteer</option>
+                                <option value="community-outreach">Community Outreach Volunteer</option>
+                                <option value="content-marketing">Content & Marketing Volunteer</option>
+                                <option value="education-training">Education & Training Volunteer</option>
+                                <option value="research-data">Research & Data Volunteer</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-availability" class="form__label">Weekly Availability *</label>
+                            <select id="volunteer-availability" name="availability" class="form__input" required>
+                                <option value="">Select availability</option>
+                                <option value="1-3">1-3 hours per week</option>
+                                <option value="3-6">3-6 hours per week</option>
+                                <option value="6-10">6-10 hours per week</option>
+                                <option value="10+">10+ hours per week</option>
+                            </select>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-skills" class="form__label">Skills & Expertise *</label>
+                            <textarea id="volunteer-skills" name="skills" class="form__input" rows="4" required
+                                placeholder="Describe your relevant skills, experience, and areas of expertise..."></textarea>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-motivation" class="form__label">Why do you want to volunteer with
+                                AGHA? *</label>
+                            <textarea id="volunteer-motivation" name="motivation" class="form__input" rows="4" required
+                                placeholder="Tell us why you're interested in volunteering and what you hope to gain from this experience..."></textarea>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="volunteer-experience" class="form__label">Previous Volunteer Experience</label>
+                            <textarea id="volunteer-experience" name="experience" class="form__input" rows="3"
+                                placeholder="Describe any previous volunteer experience (if applicable)..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--large btn-animated ripple">
+                            Submit Application
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="reveal">
+                    <div class="card" style="background: var(--gradient-primary); color: white;">
+                        <div style="padding: var(--space-6);">
+                            <h3 style="color: white; margin-bottom: var(--space-3);">Volunteer Benefits</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Certificate of Appreciation</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Receive an official certificate recognizing your contributions.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Letter of Recommendation</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Get personalized recommendations for future opportunities.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Skill Development</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Enhance your skills through hands-on project experience.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Networking Opportunities</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Connect with professionals and like-minded individuals.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Mentorship</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Receive guidance from experienced professionals in your field.</p>
+                                    </div>
+                                </li>
+                                <li
+                                    style="margin-bottom: var(--space-3); display: flex; align-items: flex-start; gap: var(--space-2);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2" style="flex-shrink: 0; margin-top: 4px;">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <div>
+                                        <strong style="color: white;">Flexible Schedule</strong>
+                                        <p
+                                            style="color: rgba(255,255,255,0.9); font-size: 0.875rem; margin-top: var(--space-1);">
+                                            Volunteer on your own terms with flexible time commitments.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-top: var(--space-4);">
+                        <div style="padding: var(--space-4);">
+                            <h4 style="margin-bottom: var(--space-2);">Contact Volunteer Coordinator</h4>
+                            <p style="color: #666; margin-bottom: var(--space-3);">Have questions about volunteering?
+                                Reach out to our volunteer team.</p>
+                            <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+                                <a href="mailto:volunteer@agha.com" class="btn btn--secondary">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" style="margin-right: var(--space-1);">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                    volunteer@agha.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer FAQs -->
+    <section class="section bg-soft-gray" id="volunteer-faqs">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Common Questions</p>
+                <h2 class="section__title">Volunteer <span class="text-gradient">FAQs</span></h2>
+                <p class="section__description">Find answers to frequently asked questions about volunteering with AGHA.
+                </p>
+            </div>
+
+            <div class="grid grid--2 gap-6">
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">What is the time commitment for volunteering?</h4>
+                        <p style="color: #666; line-height: 1.6;">Time commitments vary by role and can range from 3-10
+                            hours per week. We offer flexible scheduling to accommodate your availability, and you can
+                            discuss specific time requirements during the application process.</p>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">Do I need technical skills to volunteer?</h4>
+                        <p style="color: #666; line-height: 1.6;">While some roles require technical skills, we have
+                            opportunities for various skill sets including community outreach, content creation,
+                            marketing, and administrative support. Check each role description for specific
+                            requirements.</p>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">Is volunteering remote or in-person?</h4>
+                        <p style="color: #666; line-height: 1.6;">We offer both remote and hybrid volunteer
+                            opportunities depending on the role. Most technical roles are remote, while community
+                            outreach and event-based roles may require some in-person presence.</p>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">What benefits do volunteers receive?</h4>
+                        <p style="color: #666; line-height: 1.6;">Volunteers receive certificates of appreciation,
+                            letters of recommendation, skill development opportunities, networking access, mentorship
+                            from industry professionals, and the satisfaction of making a real community impact.</p>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">How long is the volunteer program?</h4>
+                        <p style="color: #666; line-height: 1.6;">Our volunteer program is ongoing with no fixed
+                            duration. We recommend a minimum commitment of 3 months to ensure meaningful engagement, but
+                            extensions are always possible based on mutual interest.</p>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <div style="padding: var(--space-4);">
+                        <h4 style="margin-bottom: var(--space-2);">Can I volunteer while studying or working full-time?
+                        </h4>
+                        <p style="color: #666; line-height: 1.6;">Absolutely! Our program is designed to be flexible.
+                            Many of our volunteers are students or working professionals. We work with you to create a
+                            schedule that fits your existing commitments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-soft-gray">
+        <div class="container container--content">
+            <div class="text-center reveal">
+                <h2 class="section__title mb-4">Ready to Make an <span class="text-gradient">Impact</span>?</h2>
+                <p class="section__description mb-6" style="max-width: 600px; margin: 0 auto var(--space-6);">Join our
+                    network of partners and sponsors driving digital transformation across communities.</p>
+                <div class="flex flex--center flex--wrap gap-4">
+                    <a href="#partnership-form" class="btn btn--primary btn--large btn-animated ripple">
+                        Start Partnership
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                    <a href="contact.html" class="btn btn--secondary btn--large">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container container--content">
+            <div class="footer__container">
+                <div class="footer__brand">
+                    <div class="footer__logo">AGHA</div>
+                    <p class="footer__description">Building digital solutions that transform communities and improve
+                        lives through innovation and technology.</p>
+                    <div class="footer__social">
+                        <a href="https://x.com/agha237?s=11" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/agha-corporate" target="_blank"
+                            rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link" aria-label="Tiktok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/agha.teq?igsh=eGVkM3d1OGVpa210&utm_source=qr" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Company</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="about.html" class="footer__nav-link">About Us</a></li>
+                        <li class="footer__nav-item"><a href="careers.html" class="footer__nav-link">Careers</a></li>
+                        <li class="footer__nav-item"><a href="newsroom.html" class="footer__nav-link">Newsroom</a></li>
+                        <li class="footer__nav-item"><a href="contact.html" class="footer__nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Products</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Civil Master</a>
+                        </li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">TalkTrade</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Future
+                                Products</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Services</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Software
+                                Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Mobile Apps</a>
+                        </li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Web
+                                Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">UI/UX Design</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 AGHA. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="footer__nav-link">Privacy Policy</a>
+                    <a href="#" class="footer__nav-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/form.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // Partnership Form Handling
+        document.getElementById('partnershipForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            console.log('Partnership Application:', data);
+            alert('Thank you for your partnership application! Our team will review it and get back to you soon.');
+            this.reset();
+        });
+
+        // Volunteer Form Handling
+        document.getElementById('volunteerForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            console.log('Volunteer Application:', data);
+            alert('Thank you for your volunteer application! Our team will review it and get back to you soon.');
+            this.reset();
+        });
+
+        // Language Toggle
+        const translations = {
+            en: {
+                heroSubtitle: 'Partnerships & Sponsorships',
+                heroTitle: 'Collaborate to <span class="text-gradient">Transform Communities</span>',
+                heroDescription: 'Join forces with AGHA to drive digital innovation and create lasting impact. Together, we can build solutions that matter.',
+                heroButton1: 'Become a Partner',
+                heroButton2: 'Volunteer With Us',
+                typesSubtitle: 'Partnership Opportunities',
+                typesTitle: 'Ways to <span class="text-gradient">Collaborate</span>',
+                typesDescription: 'Explore various partnership models tailored to your organization\'s goals and capacity.',
+                packagesSubtitle: 'Sponsorship Packages',
+                packagesTitle: 'Choose Your <span class="text-gradient">Impact Level</span>',
+                packagesDescription: 'Select a sponsorship package that aligns with your organization\'s goals and budget.',
+                processSubtitle: 'How It Works',
+                processTitle: 'Partnership <span class="text-gradient">Process</span>',
+                processDescription: 'Our streamlined process ensures a smooth journey from initial contact to successful collaboration.',
+                volunteerSubtitle: 'Volunteer Program',
+                volunteerTitle: 'Volunteer with <span class="text-gradient">AGHA</span>',
+                volunteerDescription: 'Join our community of volunteers dedicated to driving digital transformation and improving lives through technology.',
+                volunteerRolesSubtitle: 'Available Roles',
+                volunteerRolesTitle: 'Volunteer <span class="text-gradient">Opportunities</span>',
+                volunteerRolesDescription: 'Explore various volunteer positions that match your skills, interests, and availability.',
+                volunteerFormSubtitle: 'Join Our Team',
+                volunteerFormTitle: 'Volunteer <span class="text-gradient">Application</span>',
+                volunteerFormDescription: 'Fill out the form below to apply for a volunteer position. We\'ll review your application and get back to you soon.',
+                faqsSubtitle: 'Common Questions',
+                faqsTitle: 'Volunteer <span class="text-gradient">FAQs</span>',
+                faqsDescription: 'Find answers to frequently asked questions about volunteering with AGHA.',
+                ctaTitle: 'Ready to Make an <span class="text-gradient">Impact</span>?',
+                ctaDescription: 'Join our network of partners and sponsors driving digital transformation across communities.',
+                ctaButton1: 'Start Partnership',
+                ctaButton2: 'Contact Us'
+            },
+            fr: {
+                heroSubtitle: 'Partenariats et Parrainages',
+                heroTitle: 'Collaborez pour <span class="text-gradient">Transformer les Communautés</span>',
+                heroDescription: 'Unissez vos forces à AGHA pour stimuler l\'innovation numérique et créer un impact durable. Ensemble, nous pouvons construire des solutions qui comptent.',
+                heroButton1: 'Devenir Partenaire',
+                heroButton2: 'Bénévole Avec Nous',
+                typesSubtitle: 'Opportunités de Partenariat',
+                typesTitle: 'Façons de <span class="text-gradient">Collaborer</span>',
+                typesDescription: 'Explorez divers modèles de partenariat adaptés aux objectifs et à la capacité de votre organisation.',
+                packagesSubtitle: 'Forfaits de Parrainage',
+                packagesTitle: 'Choisissez Votre <span class="text-gradient">Niveau d\'Impact</span>',
+                packagesDescription: 'Sélectionnez un forfait de parrainage qui correspond aux objectifs et au budget de votre organisation.',
+                processSubtitle: 'Comment Ça Marche',
+                processTitle: 'Processus de <span class="text-gradient">Partenariat</span>',
+                processDescription: 'Notre processus rationalisé assure un parcours fluide du contact initial à la collaboration réussie.',
+                volunteerSubtitle: 'Programme de Bénévolat',
+                volunteerTitle: 'Bénévole avec <span class="text-gradient">AGHA</span>',
+                volunteerDescription: 'Rejoignez notre communauté de bénévoles dédiés à stimuler la transformation numérique et à améliorer les vies grâce à la technologie.',
+                volunteerRolesSubtitle: 'Rôles Disponibles',
+                volunteerRolesTitle: '<span class="text-gradient">Opportunités</span> de Bénévolat',
+                volunteerRolesDescription: 'Explorez divers postes de bénévolat qui correspondent à vos compétences, vos intérêts et votre disponibilité.',
+                volunteerFormSubtitle: 'Rejoignez Notre Équipe',
+                volunteerFormTitle: '<span class="text-gradient">Demande</span> de Bénévolat',
+                volunteerFormDescription: 'Remplissez le formulaire ci-dessous pour postuler à un poste de bénévole. Nous examinerons votre candidature et vous répondrons bientôt.',
+                faqsSubtitle: 'Questions Courantes',
+                faqsTitle: '<span class="text-gradient">FAQ</span> sur le Bénévolat',
+                faqsDescription: 'Trouvez des réponses aux questions fréquemment posées sur le bénévolat avec AGHA.',
+                ctaTitle: 'Prêt à Faire un <span class="text-gradient">Impact</span>?',
+                ctaDescription: 'Rejoignez notre réseau de partenaires et de sponsors qui stimulent la transformation numérique dans les communautés.',
+                ctaButton1: 'Commencer un Partenariat',
+                ctaButton2: 'Contactez-Nous'
+            }
+        };
+
+        let currentLang = 'en';
+
+        document.getElementById('langToggle').addEventListener('click', function () {
+            currentLang = currentLang === 'en' ? 'fr' : 'en';
+            document.getElementById('langText').textContent = currentLang === 'en' ? 'FR' : 'EN';
+            document.documentElement.lang = currentLang;
+
+            // Update hero section
+            document.querySelector('.section--hero .section__subtitle').textContent = translations[currentLang].heroSubtitle;
+            document.querySelector('.section--hero .section__title').innerHTML = translations[currentLang].heroTitle;
+            document.querySelector('.section--hero .section__description').textContent = translations[currentLang].heroDescription;
+            document.querySelector('.section--hero .btn--primary').innerHTML = currentLang === 'en' ?
+                'Become a Partner <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>' :
+                'Devenir Partenaire <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
+            document.querySelector('.section--hero .btn--secondary').textContent = translations[currentLang].heroButton2;
+
+            // Update partnership types
+            document.querySelector('#types .section__subtitle').textContent = translations[currentLang].typesSubtitle;
+            document.querySelector('#types .section__title').innerHTML = translations[currentLang].typesTitle;
+            document.querySelector('#types .section__description').textContent = translations[currentLang].typesDescription;
+
+            // Update packages
+            document.querySelector('#packages .section__subtitle').textContent = translations[currentLang].packagesSubtitle;
+            document.querySelector('#packages .section__title').innerHTML = translations[currentLang].packagesTitle;
+            document.querySelector('#packages .section__description').textContent = translations[currentLang].packagesDescription;
+
+            // Update process
+            document.querySelector('#process .section__subtitle').textContent = translations[currentLang].processSubtitle;
+            document.querySelector('#process .section__title').innerHTML = translations[currentLang].processTitle;
+            document.querySelector('#process .section__description').textContent = translations[currentLang].processDescription;
+
+            // Update volunteer section
+            document.querySelector('#volunteer .section__subtitle').textContent = translations[currentLang].volunteerSubtitle;
+            document.querySelector('#volunteer .section__title').innerHTML = translations[currentLang].volunteerTitle;
+            document.querySelector('#volunteer .section__description').textContent = translations[currentLang].volunteerDescription;
+
+            // Update volunteer opportunities
+            const volunteerRolesHeader = document.querySelector('#volunteer .section__header:nth-of-type(2)');
+            if (volunteerRolesHeader) {
+                volunteerRolesHeader.querySelector('.section__subtitle').textContent = translations[currentLang].volunteerRolesSubtitle;
+                volunteerRolesHeader.querySelector('.section__title').innerHTML = translations[currentLang].volunteerRolesTitle;
+                volunteerRolesHeader.querySelector('.section__description').textContent = translations[currentLang].volunteerRolesDescription;
+            }
+
+            // Update volunteer form
+            document.querySelector('#volunteer-form .section__subtitle').textContent = translations[currentLang].volunteerFormSubtitle;
+            document.querySelector('#volunteer-form .section__title').innerHTML = translations[currentLang].volunteerFormTitle;
+            document.querySelector('#volunteer-form .section__description').textContent = translations[currentLang].volunteerFormDescription;
+
+            // Update FAQs
+            document.querySelector('#volunteer-faqs .section__subtitle').textContent = translations[currentLang].faqsSubtitle;
+            document.querySelector('#volunteer-faqs .section__title').innerHTML = translations[currentLang].faqsTitle;
+            document.querySelector('#volunteer-faqs .section__description').textContent = translations[currentLang].faqsDescription;
+
+            // Update CTA
+            document.querySelector('.bg-soft-gray:last-of-type .section__title').innerHTML = translations[currentLang].ctaTitle;
+            document.querySelector('.bg-soft-gray:last-of-type .section__description').textContent = translations[currentLang].ctaDescription;
+            document.querySelector('.bg-soft-gray:last-of-type .btn--primary').innerHTML = currentLang === 'en' ?
+                'Start Partnership <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>' :
+                'Commencer un Partenariat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
+            document.querySelector('.bg-soft-gray:last-of-type .btn--secondary').textContent = translations[currentLang].ctaButton2;
+        });
+    </script>
+</body>
+
+</html>

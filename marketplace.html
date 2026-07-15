@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore AGHA's Products & Solutions Marketplace - business systems, ready-made websites, and digital solutions for every need.">
+    <meta name="keywords" content="AGHA, marketplace, business systems, ready-made websites, digital solutions, e-commerce, POS, CRM, ERP">
+    <meta name="author" content="AGHA">
+    <meta name="theme-color" content="#2F80FF">
+
+    <title>Marketplace - AGHA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">AGHA</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="index.html" class="navbar__logo" aria-label="AGHA Home">AGHA</a>
+
+            <ul class="navbar__menu">
+                <li><a href="index.html" class="navbar__link">Home</a></li>
+                <li><a href="about.html" class="navbar__link">About</a></li>
+                <li><a href="products.html" class="navbar__link">Products</a></li>
+                <li><a href="services.html" class="navbar__link">Services</a></li>
+                <li><a href="impact.html" class="navbar__link">Impact</a></li>
+                <li><a href="partnerships.html" class="navbar__link">Partnerships</a></li>
+                <li><a href="careers.html" class="navbar__link">Careers</a></li>
+                <li><a href="newsroom.html" class="navbar__link">Newsroom</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                            </svg>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="navbar__overlay"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section section--hero bg-gradient-primary" id="hero">
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="reveal">
+                    <p class="section__subtitle">Products & Solutions Marketplace</p>
+                    <h1 class="section__title">Find Your Perfect <span class="text-gradient">Solution</span></h1>
+                    <p class="section__description mb-6">Explore our comprehensive marketplace of business systems, ready-made websites, and digital solutions designed to help you succeed.</p>
+                    <div class="flex flex--wrap gap-4">
+                        <a href="#business-systems" class="btn btn--primary btn--large btn-animated ripple">
+                            Browse Solutions
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#ready-made-websites" class="btn btn--secondary btn--large">
+                            View Websites
+                        </a>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <div class="floating">
+                        <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="250" cy="200" r="150" fill="url(#grad1)" opacity="0.1"/>
+                            <circle cx="250" cy="200" r="100" fill="url(#grad2)" opacity="0.15"/>
+                            <circle cx="250" cy="200" r="50" fill="url(#grad1)" opacity="0.2"/>
+                            <path d="M250 50 L250 350 M100 200 L400 200" stroke="url(#grad1)" stroke-width="2" opacity="0.3"/>
+                            <circle cx="250" cy="200" r="20" fill="url(#grad2)"/>
+                            <circle cx="320" cy="150" r="10" fill="url(#grad1)"/>
+                            <circle cx="180" cy="250" r="10" fill="url(#grad1)"/>
+                            <circle cx="300" cy="280" r="8" fill="url(#grad2)"/>
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#2F80FF"/>
+                                    <stop offset="100%" style="stop-color:#00C853"/>
+                                </linearGradient>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00C853"/>
+                                    <stop offset="100%" style="stop-color:#2F80FF"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Systems Section -->
+    <section class="section" id="business-systems">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Business Systems</p>
+                <h2 class="section__title">Complete <span class="text-gradient">Management Solutions</span></h2>
+                <p class="section__description">Streamline your operations with our comprehensive business management systems designed for efficiency and growth.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-8 2a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Store Management</h3>
+                    <p class="card__description">Complete retail management with inventory tracking, sales analytics, customer management, and integrated payment processing.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Bank Management</h3>
+                    <p class="card__description">Secure banking solution with account management, transaction processing, loan tracking, and regulatory compliance features.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">School Management</h3>
+                    <p class="card__description">Comprehensive educational platform with student records, grade management, attendance tracking, and parent communication.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8"/>
+                            <path d="M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/>
+                            <path d="M12 11V3"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Hospital Management</h3>
+                    <p class="card__description">Healthcare management system with patient records, appointment scheduling, billing, and pharmacy integration.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Pharmacy Management</h3>
+                    <p class="card__description">Pharmacy operations management with drug inventory, prescription processing, expiry tracking, and sales reporting.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Hotel Management</h3>
+                    <p class="card__description">Hotel operations system with room booking, guest management, housekeeping coordination, and billing integration.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                            <line x1="6" y1="1" x2="6" y2="4"/>
+                            <line x1="10" y1="1" x2="10" y2="4"/>
+                            <line x1="14" y1="1" x2="14" y2="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Restaurant Management</h3>
+                    <p class="card__description">Restaurant POS with menu management, table reservations, kitchen display, and customer loyalty programs.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Church Management</h3>
+                    <p class="card__description">Church administration with member management, donation tracking, event scheduling, and communication tools.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Cooperative/SACCO</h3>
+                    <p class="card__description">SACCO management with member shares, loan processing, dividend calculations, and financial reporting.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">Request Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ready-Made Websites Section -->
+    <section class="section bg-soft-gray" id="ready-made-websites">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Ready-Made Websites</p>
+                <h2 class="section__title">Launch Your <span class="text-gradient">Online Presence</span></h2>
+                <p class="section__description">Professional, customizable websites ready to deploy for your business or organization.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Business Website</h3>
+                    <p class="card__description">Professional business website with services, portfolio, testimonials, and contact form sections.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">School Website</h3>
+                    <p class="card__description">Educational institution website with programs, faculty, admissions, and news sections.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Church Website</h3>
+                    <p class="card__description">Church website with sermons, events, ministries, donation integration, and member portal.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Hotel Website</h3>
+                    <p class="card__description">Hotel booking website with room gallery, amenities, reservation system, and guest reviews.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">NGO Website</h3>
+                    <p class="card__description">Non-profit website with mission, projects, donation integration, volunteer signup, and impact stories.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Portfolio Website</h3>
+                    <p class="card__description">Personal portfolio website with project gallery, skills, about section, and contact form.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-8 2a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">E-commerce Website</h3>
+                    <p class="card__description">Online store with product catalog, shopping cart, payment integration, and order management.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">News Website</h3>
+                    <p class="card__description">News portal with article management, categories, comments, and newsletter subscription.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14"/>
+                            <path d="M10 9v8"/>
+                            <path d="M14 9v8"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Real Estate Website</h3>
+                    <p class="card__description">Property listing website with search filters, property details, agent profiles, and inquiry forms.</p>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn--primary">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Solutions CTA -->
+    <section class="section" id="custom-solutions">
+        <div class="container container--content">
+            <div class="card" style="background: var(--gradient-primary); color: white;">
+                <div style="padding: var(--space-8);">
+                    <div class="grid grid--2 flex--center">
+                        <div class="reveal">
+                            <h2 style="color: white; margin-bottom: var(--space-3);">Need a Custom Solution?</h2>
+                            <p style="color: rgba(255,255,255,0.9); margin-bottom: var(--space-4);">Can't find what you're looking for? We build custom digital solutions tailored to your specific business needs. From concept to deployment, our team works with you to create the perfect solution.</p>
+                            <div style="display: flex; gap: var(--space-3);">
+                                <a href="contact.html" class="btn btn--secondary">Request Consultation</a>
+                                <a href="services.html" class="btn" style="background: rgba(255,255,255,0.2); color: white;">Our Services</a>
+                            </div>
+                        </div>
+                        <div class="reveal">
+                            <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="200" cy="150" r="100" fill="rgba(255,255,255,0.1)"/>
+                                <circle cx="200" cy="150" r="70" fill="rgba(255,255,255,0.15)"/>
+                                <path d="M200 50 L200 250 M100 150 L300 150" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                                <circle cx="200" cy="150" r="30" fill="rgba(255,255,255,0.2)"/>
+                                <circle cx="260" cy="100" r="15" fill="rgba(255,255,255,0.15)"/>
+                                <circle cx="140" cy="200" r="15" fill="rgba(255,255,255,0.15)"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-soft-gray" id="cta">
+        <div class="container container--content">
+            <div class="text-center reveal">
+                <h2 class="section__title mb-4">Ready to Get <span class="text-gradient">Started</span>?</h2>
+                <p class="section__description mb-6" style="max-width: 600px; margin: 0 auto var(--space-6);">Browse our marketplace or contact us to discuss your specific needs and find the perfect solution for your business.</p>
+                <div class="flex flex--center flex--wrap gap-4">
+                    <a href="contact.html" class="btn btn--primary btn--large btn-animated ripple">
+                        Request Quote
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                    <a href="products.html" class="btn btn--secondary btn--large">
+                        View Our Products
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container container--content">
+            <div class="footer__container">
+                <div class="footer__brand">
+                    <div class="footer__logo">AGHA</div>
+                    <p class="footer__description">Building digital solutions that transform communities and improve
+                        lives through innovation and technology.</p>
+                    <div class="footer__social">
+                        <a href="https://x.com/agha_corporate" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/agha-company-33542b422?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Tiktok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/agha.teq?igsh=eGVkM3d1OGVpa210&utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                            <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Tiktok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Company</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="about.html" class="footer__nav-link">About Us</a></li>
+                        <li class="footer__nav-item"><a href="careers.html" class="footer__nav-link">Careers</a></li>
+                        <li class="footer__nav-item"><a href="newsroom.html" class="footer__nav-link">Newsroom</a></li>
+                        <li class="footer__nav-item"><a href="contact.html" class="footer__nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Products</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Civil Master</a>
+                        </li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">TalkTrade</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Future
+                                Products</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer__nav-title">Services</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Software
+                                Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Mobile Apps</a>
+                        </li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Web
+                                Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">UI/UX Design</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 AGHA. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="footer__nav-link">Privacy Policy</a>
+                    <a href="#" class="footer__nav-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/form.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
